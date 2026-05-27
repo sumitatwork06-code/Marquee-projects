@@ -1,0 +1,33 @@
+Vcs is a software which tracks the code along with time.(from medium documentation)
+Vcs tracks 
+->Who changed the code?
+->What changed?
+->When changed?
+->Why changed?
+
+*Types of Vcs
+1.Local Vcs  --is a system that tracks changes to files on your own computer, like a personal time machine for code.And if system crashes all data is gone.Ex-RCS , SCCS
+2.Centralized Vcs --Centralized data server for all, codes are managed from there only.
+3.Distributed Vcs --(Git) manage from different devices by accessing a single server and made changes in required part.
+
+Git- It is a distributed version control system used to track changes in code, manage different versions, and help developers collaborate on projects efficiently 🚀💻
+1. Hashing
+2.Compression
+3.Object Storgae
+4. Redo duplication
+
+->> Git has three states.
+1.Working Directory
+2.Staging Area
+3.Git Repository
+
+->>Feature	Git	GitHub
+                    
+                      Git(2005)                              Github(2008)
+
+What it is  	A version control system    A cloud platform for hosting Git repositories
+Works on	    Your local computer	        Internet/server
+Main purpose	Track code changes	        Store, share, and collaborate on 
+Intern	        No                      	Usually yes
+Created for	    Managing versions of files	Team collaboration & project hosting
+Example	        git commit, git branch	     Pull requests, repositories, issues 

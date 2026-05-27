@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic ID Card</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f4f4f4;
+            margin: 0;
+        }
+
+        .id-card {
+            display: flex;
+            width: 350px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        
+        .left-side {
+            background-color: #d1121d;
+            color: white;
+            width: 35%;
+            padding: 15px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .left-side h4 {
+            font-size: 10px;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        .photo {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border: 3px solid white;
+            object-fit: cover;
+        }
+
+       
+        .right-side {
+            padding: 15px;
+            width: 65%;
+            color: #333;
+        }
+
+        .header h2 {
+            margin: 0;
+            font-size: 16px;
+            color: #000;
+        }
+
+        .name {
+            font-size: 14px;
+            font-weight: bold;
+            margin: 15px 0 10px 0;
+            color: #000;
+        }
+
+        .details p {
+            font-size: 10px;
+            margin: 4px 0;
+        }
+
+        .details strong {
+            display: inline-block;
+            width: 85px;
+        }
+
+        .barcode {
+            margin-top: 15px;
+            font-family: monospace;
+            font-size: 10px;
+            letter-spacing: 2px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="id-card">
+        
+        <div class="left-side">
+            <h4>FACULTY OF<br>ENGINEERING</h4>
+            <img class="photo" src="Gemini_Generated_Image_gn92ejgn92ejgn92.png" alt="Student Photo">
+        </div>
+
+        <div class="right-side">
+            <div class="header">
+                <h2>Parul University</h2>
+            </div>
+            
+            <div class="name">SUMIT SINGH</div>
+            
+            <div class="details">
+                <p><strong>Enrollment No:</strong> 2403051050649</p>
+                <p><strong>Department:</strong> CSE</p>
+                <p><strong>Institute:</strong> PIT</p>
+            </div>
+
+            <div class="barcode">
+                |||||||||||||||||||||<br>
+                561311240487578490947
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
